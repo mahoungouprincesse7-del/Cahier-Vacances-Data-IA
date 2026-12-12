@@ -1,6 +1,6 @@
-# 🏖️ Cahier de vacances Data & IA — 6 projets en 2026
+# 🏖️ Cahier de vacances Data & IA — 7 projets en 2026
 
-Série de mini-projets réalisés pendant l'été 2026 dans le cadre du **Cahier de vacances [Machine Learnia](https://github.com/MachineLearnia/Cahier-Vacances-2026)**. Chaque semaine, un projet complet : de l'analyse SQL au Deep Learning, en passant par le Machine Learning, l'optimisation, les LLM et les séries temporelles.
+Série de mini-projets réalisés pendant l'été 2026 dans le cadre du **Cahier de vacances [Machine Learnia](https://github.com/MachineLearnia/Cahier-Vacances-2026)**. Chaque semaine, un projet complet : de l'analyse SQL au Deep Learning, en passant par le Machine Learning, l'optimisation, les LLM, les séries temporelles et l'IA agentique.
 
 ## 📚 Les projets
 
@@ -12,6 +12,7 @@ Série de mini-projets réalisés pendant l'été 2026 dans le cadre du **Cahier
 | 04 | [🤖 Assistant IA RAG pour un hôtel](Projet_04) | Pipeline RAG sur 5 PDF : embeddings, recherche sémantique, réponses sourcées | Assistant qui répond uniquement à partir de la documentation | Hugging Face, Sentence Transformers, LLM |
 | 05 | [🐠 Détection de poissons](Projet_05) | Fine-tuning d'un Faster R-CNN sur 7 750 photos et 13 espèces | De `bird` (erreur) à `ClownFish` à 98 % | PyTorch, torchvision |
 | 06 | [🍦 Prévision des ventes de glaces](Projet_06) | Autocorrélation, modèles MA et ARMA, prévision à 7 jours | Erreur réduite de **22 %** vs « comme hier » | statsmodels |
+| 07 | [🧳 Agent IA de planification de voyages](Projet_07) | Agent sans LLM : recherche de vols, d'hôtels et d'activités, recherche sémantique et ajustement du séjour selon le budget | Proposition de voyage avec compromis expliqués et réservation en base après confirmation | Python, SQLite, Sentence Transformers, Streamlit |
 
 ## 🧠 Compétences mobilisées
 
@@ -19,6 +20,7 @@ Série de mini-projets réalisés pendant l'été 2026 dans le cadre du **Cahier
 - **Machine Learning** : classification (Random Forest), clustering (K-Means, CAH), score de silhouette
 - **Deep Learning** : PyTorch, transfer learning, détection d'objets
 - **IA générative** : LLM, embeddings, RAG
+- **IA agentique** : orchestration d'outils, boucle de décision, adaptation aux contraintes, validation humaine et interface Streamlit
 - **Statistiques** : séries temporelles (MA, ARMA), AIC, tests sur les résidus
 - **Optimisation** : problème du voyageur de commerce, algorithme glouton, 2-opt
 
