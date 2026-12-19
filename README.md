@@ -34,6 +34,6 @@ uv sync
 
 Puis ouvrir le notebook du projet souhaité (`Projet_0X/projet_0X.ipynb`) dans Jupyter ou VS Code. Le Projet 05 nécessite un GPU (réalisé sur Google Colab).
 
----
 
-👩‍💻 **Princesse Mahoungou** — M1 Modélisation des données, Université de Lille · [LinkedIn](https://www.linkedin.com/in/mahoungou-princesse-74509a2a0)
+
+👩‍💻 **Princesse Mahoungou** — M1 Modélisation des données, Université de Lille · [LinkedIn](https://www.linkedin.com/in/mahoungou-princesse-74509a2a0).
